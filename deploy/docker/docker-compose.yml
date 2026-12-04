@@ -41,7 +41,7 @@ x-dotnet-service: &dotnet-service
 
 services:
   postgres:
-    image: postgres:17-alpine
+    image: postgres:19-alpine
     container_name: ${POSTGRES_CONTAINER_NAME:-tendersync-postgres}
     restart: unless-stopped
     environment:
